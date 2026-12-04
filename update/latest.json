@@ -1,44 +1,44 @@
 {
-  "version": "5.2.18",
-  "lua_rev": "5.2.18",
-  "notes": "NoxBot V3 5.2.18",
+  "version": "5.2.19",
+  "lua_rev": "5.2.19",
+  "notes": "NoxBot V3 5.2.19",
   "files": [
     {
       "name": "nox_lua.zip",
-      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.18/nox_lua.zip",
-      "sha256": "f3ea7606e130f93fce915e74bc9a841a858366703b2a9b3c0b381c05551de008"
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.19/nox_lua.zip",
+      "sha256": "42198bb6e3f40ed004ca04c063f5bec3f7929d36536a0930e1bbdf86c47ee002"
     },
     {
       "name": "NoxBotBridge.dll",
-      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.18/NoxBotBridge.dll",
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.19/NoxBotBridge.dll",
       "sha256": "714779d11aff699b360c1f79c46b99f65bf569a18579da408a1c0fd4b912dc96"
     },
     {
       "name": "NoxBotBridge32.dll",
-      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.18/NoxBotBridge32.dll",
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.19/NoxBotBridge32.dll",
       "sha256": "7928e20026bf7435c89d6d6c3dbb57c20dfd6b17e6f7051a253048c062f27dba"
     },
     {
       "name": "NoxBotDashboard.exe",
-      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.18/NoxBotDashboard.exe",
-      "sha256": "a325d9c4c4f8bc7db70d7ee267803090b464462be30a38db822567e1a39e3a29"
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.19/NoxBotDashboard.exe",
+      "sha256": "f306a662106268487a113d7f1fa1966f74a84cc4ee533dc0a7e01cab3272974c"
     },
     {
       "name": "NoxBotUpdater.exe",
-      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.18/NoxBotUpdater.exe",
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.19/NoxBotUpdater.exe",
       "sha256": "b0888742d19a44c17413b4297ba9e19cd9150f51b6f8844f2e7ac64086a390cc"
     },
     {
       "name": "NoxBotV3.exe",
-      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.18/NoxBotV3.exe",
-      "sha256": "2a8a79c1205582d602c80a32c095899b2b88cf50b3c980c6281c01297f0d91ff"
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.19/NoxBotV3.exe",
+      "sha256": "4c2605bb5487a95b087b899fd5a54b85d28e51ba774d74c4d70d1ae167ccafa5"
     },
     {
       "name": "NoxInject32.exe",
-      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.18/NoxInject32.exe",
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.19/NoxInject32.exe",
       "sha256": "a54935b5e0ddbbb4cda1112a8e776786f126ead7f2cf95a3ef5e2c84576d9472"
     }
   ],
-  "sig": "750eb6d76c1d9ee786b556e1ef78a4d62c07ae3da1a7993976a5e957e51ca0bd82ca10ce9c8a6bb02df34f40cb994d1c6346d8ad5851b0e81ad9a799b871ad5d",
-  "sig_ext": "e909a36c2f2a6ffcfc5ef779847a173e889dd248609993ac75f3a65152d8c7aea531abe55fffe022fb014b24e23cde43848251349fb6c34d27a521b7842626f1"
+  "sig": "750dcf05c02131710b7c5addf23131acb260cacd4bddc60b52bde5ab6aecab28744df10921f2e357186561411fd6a5cb8fccd5c757f0b1855dda84acd249e82a",
+  "sig_ext": "aed3863de7f4fef017ac639c8d0a5633fb93f686b51f8b10f1ffae99bb1657aa4cd1a2eac9ab1109e804c36a88d8cf7c341f8f442cb162c894411ea0b6ecc1bb"
 }

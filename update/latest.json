@@ -1,44 +1,44 @@
 {
-  "version": "5.2.26",
-  "lua_rev": "5.2.26",
-  "notes": "NoxBot V3 5.2.26: clearer help texts in the Dashboard (Dash, Push BP, Auto trap, Last exiva, Anti red skull, Use item by message, Equipment sets and more) and fixed 'Health percent' labels in Equipment sets. Full guide: noxbot.eu/guide",
+  "version": "5.2.30",
+  "lua_rev": "5.2.30",
+  "notes": "NoxBot V3 5.2.30: AttackBot now casts your spells top to bottom (exori gran first, exori only while it recharges) and learns the real server cooldowns; AoE Position keeps following your knight when he leaves the screen; area runes avoid party members when another tile works; Equipment sets and Sell Exceptions keep working after relog; settings never saved into another character's folder (32-bit); Dashboard orders always delivered; less lag (no map scan when a waypoint has no path, fewer disk writes) and smaller fixes.",
   "files": [
     {
       "name": "nox_lua.zip",
-      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.26/nox_lua.zip",
-      "sha256": "3330cf06670fbbc03b3136ad7fce21d8e245eabca2fc059de5bee6110692e3d1"
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.30/nox_lua.zip",
+      "sha256": "3e9340207d2d52f9915972e76ff9fcb24c0bc088c6ce38fc01c64579d20acda1"
     },
     {
       "name": "NoxBotBridge.dll",
-      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.26/NoxBotBridge.dll",
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.30/NoxBotBridge.dll",
       "sha256": "86bb0e6bebf47d7215d3bb62bc9a9904de81f81cf717d611c3ecdfb436469d62"
     },
     {
       "name": "NoxBotBridge32.dll",
-      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.26/NoxBotBridge32.dll",
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.30/NoxBotBridge32.dll",
       "sha256": "f3399d1f9502ca5630f79c5b6e90ab6964730d320ed87cadd856f930bef5284b"
     },
     {
       "name": "NoxBotDashboard.exe",
-      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.26/NoxBotDashboard.exe",
-      "sha256": "e504daf75d72a09fdd676d78631379ead9c73fc8bcef47aac139df899c1c6f57"
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.30/NoxBotDashboard.exe",
+      "sha256": "90aab9830ef5e08e567a83a971f4108acf198ce5f77fe09c5c1e942773a45de3"
     },
     {
       "name": "NoxBotUpdater.exe",
-      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.26/NoxBotUpdater.exe",
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.30/NoxBotUpdater.exe",
       "sha256": "e83018abddb1b29861850af15240d9181dfda1cbb1ce2ecf821c653d28987a7e"
     },
     {
       "name": "NoxBotV3.exe",
-      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.26/NoxBotV3.exe",
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.30/NoxBotV3.exe",
       "sha256": "b092fc36c477a942d4bee98e7bf8bd55ab481386317ddd1b0e4380d730945a7a"
     },
     {
       "name": "NoxInject32.exe",
-      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.26/NoxInject32.exe",
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.30/NoxInject32.exe",
       "sha256": "a54935b5e0ddbbb4cda1112a8e776786f126ead7f2cf95a3ef5e2c84576d9472"
     }
   ],
-  "sig": "922a27bd66197b728e785f76e6ed05710b36b4f27c23a433468a7df0184e445bfa9df23311615517530e31a81075704f2bf10c61d3a181c5a1e9a6c22bba361f",
-  "sig_ext": "7bfe8ad2bbad1f2bbac27b772f4cffd4cef0358e776e74733e6d2d205dd4ac6f4477492e5773082075b5539de84d3e965c4ea44ee6b0ca8b7d7a7fd07b3ab10f"
+  "sig": "c8f2476c5026ce800442f2fa97f3d17ed2486db102789e266afa62ef6a0e4469c4a1300d0ffce6fbb45b1681fcb6444c0043aa28ca9bdfe97b64d07866e43d5c",
+  "sig_ext": "619ba228c5e4ec2abc62c1043a46f35a40298f82c3a7d277badcdb1f225ff8bcbdf3839c5b29a4fd8d8b08d1f5480feb7443ad614555211dd10e72eeb9d82510"
 }

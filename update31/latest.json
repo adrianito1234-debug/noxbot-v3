@@ -6,7 +6,7 @@
     {
       "name": "nox_lua.zip",
       "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.31/nox_lua.zip",
-      "sha256": "c31553e9d46824f14f6cf1f12a928d1e96104c03be6b664ef63a67bc818d24e7"
+      "sha256": "23f21a49c143a1d62d512315a7e0146c4c759d095b6c5de51921346a6cb5fc29"
     },
     {
       "name": "NoxBotBridge.dll",
@@ -21,7 +21,7 @@
     {
       "name": "NoxBotDashboard.exe",
       "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.31/NoxBotDashboard.exe",
-      "sha256": "871ebb20f09dca9e658c745dfdabf2a7e4ca5764b4421ff48293a2d9b8f131fb"
+      "sha256": "74ae69347f65c301ee106012837acb37380f02a7fd6218d4481f5c53839c2f53"
     },
     {
       "name": "NoxBotUpdater.exe",
@@ -39,6 +39,6 @@
       "sha256": "a54935b5e0ddbbb4cda1112a8e776786f126ead7f2cf95a3ef5e2c84576d9472"
     }
   ],
-  "sig": "00963e17170a1459062417bebc79a720c149eeb585a7e67a838403b96b892ba1be976645b50cd2f1d662f74d50aec954783160e0d563187d700dbd5dcebae052",
-  "sig_ext": "fac5033f9968c8c7a345a68ae5cd66ab99c8371bef1d32b3609df53d11db544122f32a2021b9b2331f9d19e45892b99f87a4fda12e75ec39aedc398077bd22b2"
+  "sig": "9e3c2c51589fef3235f7263ff9ed327d0127eb00cade32fe884b05eedb2d474dbe4f15b4eb3169296e6bfc80a77c194c4c7ba20abd4a9c51b4de24a9fd56861d",
+  "sig_ext": "cb760002587736354a817135f6ff676f87d3b63aee758b90846a1592c44900dcac38131228e0fa3fb7f7f59bafd4f825e23758e3296b8caa071f3b6d097105d2"
 }

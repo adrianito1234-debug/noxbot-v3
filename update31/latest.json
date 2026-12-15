@@ -1,0 +1,44 @@
+{
+  "version": "5.2.31",
+  "lua_rev": "5.2.31",
+  "notes": "NoxBot V3 5.2.31",
+  "files": [
+    {
+      "name": "nox_lua.zip",
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.31/nox_lua.zip",
+      "sha256": "c31553e9d46824f14f6cf1f12a928d1e96104c03be6b664ef63a67bc818d24e7"
+    },
+    {
+      "name": "NoxBotBridge.dll",
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.31/NoxBotBridge.dll",
+      "sha256": "cb44b9368d931fafca9770dbe132841067da76e415ee39eae224ec52f8680094"
+    },
+    {
+      "name": "NoxBotBridge32.dll",
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.31/NoxBotBridge32.dll",
+      "sha256": "e4633b0f6a9d1204bc1015797f0ae3e3c1e22bf28723480b78ce90ea957cfc04"
+    },
+    {
+      "name": "NoxBotDashboard.exe",
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.31/NoxBotDashboard.exe",
+      "sha256": "871ebb20f09dca9e658c745dfdabf2a7e4ca5764b4421ff48293a2d9b8f131fb"
+    },
+    {
+      "name": "NoxBotUpdater.exe",
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.31/NoxBotUpdater.exe",
+      "sha256": "681ee50d3cfb20e53d2ae05e20f2808c3e444b79bebe7ef0c62060044dfbf94d"
+    },
+    {
+      "name": "NoxBotV3.exe",
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.31/NoxBotV3.exe",
+      "sha256": "b6f0b7f05ae9b737365db65680bf0e1984c774fe50a4b44596b32614ef601825"
+    },
+    {
+      "name": "NoxInject32.exe",
+      "url": "https://raw.githubusercontent.com/adrianito1234-debug/noxbot-v3/main/update/5.2.31/NoxInject32.exe",
+      "sha256": "a54935b5e0ddbbb4cda1112a8e776786f126ead7f2cf95a3ef5e2c84576d9472"
+    }
+  ],
+  "sig": "00963e17170a1459062417bebc79a720c149eeb585a7e67a838403b96b892ba1be976645b50cd2f1d662f74d50aec954783160e0d563187d700dbd5dcebae052",
+  "sig_ext": "fac5033f9968c8c7a345a68ae5cd66ab99c8371bef1d32b3609df53d11db544122f32a2021b9b2331f9d19e45892b99f87a4fda12e75ec39aedc398077bd22b2"
+}
